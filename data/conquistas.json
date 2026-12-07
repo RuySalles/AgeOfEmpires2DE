@@ -1,7 +1,7 @@
 {
   "_leia-me": "Conteúdo da página de conquistas. Nomes, descrições e porcentagens vêm da Steam (tools/steam_importar.py cria; tools/update_steam.py mantém as % atualizadas). Dicas, capítulos, roteiro e campos extras são escritos à mão. Nunca mude a chave de uma conquista: ela é o id oficial da Steam e guarda o progresso.",
   "steamAppId": 813780,
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "completion": "",
   "intro": "As 370 conquistas de <strong>Age of Empires II: Definitive Edition</strong> na Steam, do jogo base às DLCs, com o atalho de cada uma, a missão onde sai e o que dá para fazer junto. A mais rara, <em>Acumulardrada</em>, tem menos de 0,1% dos jogadores.",
   "overview": {
@@ -659,7 +659,7 @@
     "CELTS_VICTORY": {
       "name": "Vitória Celta",
       "desc": "Vença uma partida jogando com os celtas.",
-      "pct": 52.9,
+      "pct": 53.0,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Sai naturalmente na campanha de William Wallace.",
       "difficulty": 1,
       "time": "~3 min",
@@ -1019,7 +1019,7 @@
     "TEUTONS_VICTORY": {
       "name": "Vitória Teutoa",
       "desc": "Vença uma partida jogando com os teutões.",
-      "pct": 30.9,
+      "pct": 31.0,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online).",
       "difficulty": 1,
       "time": "~3 min",
@@ -1079,7 +1079,7 @@
     "ACHIEVEMENT_CAMPAIGN_WALLACE_COMPLETED": {
       "name": "Guardião da Escócia",
       "desc": "Complete a Campanha de William Wallace.",
-      "pct": 18.0,
+      "pct": 18.1,
       "tip": "Vença a missão final da campanha de William Wallace, em qualquer dificuldade. Jogue já fazendo as conquistas de missão desta campanha para não repetir fases. É a campanha-tutorial: curta e fácil, bom primeiro passo.",
       "difficulty": 1,
       "together": [
@@ -1155,7 +1155,7 @@
     "ACHIEVEMENT_CAMPAIGN_MONTEZUMA_COMPLETED": {
       "name": "Imperador de Tenochtitlán",
       "desc": "Complete a Campanha de Montezuma.",
-      "pct": 4.9,
+      "pct": 5.0,
       "tip": "Vença a missão final da campanha de Montezuma, em qualquer dificuldade. Jogue já fazendo as conquistas de missão desta campanha para não repetir fases.",
       "difficulty": 2,
       "sources": [
@@ -1343,7 +1343,7 @@
     "ACHIEVEMENT_CAMPAIGN_HISTORICAL_BATTLES_COMPLETE": {
       "name": "Fera das Batalhas",
       "desc": "Complete todas as Batalhas Históricas no modo para um jogador.",
-      "pct": 2.1,
+      "pct": 2.2,
       "tip": "Vença todas as Batalhas Históricas no modo para um jogador. As que não têm conquista própria: Bukhara, Dos Pilas, Tours, York, Honfoglalás, Hastings, Manzikert, Chipre, Agincourt e Kyoto. Faça as com conquista já mirando nela.",
       "difficulty": 4,
       "time": "~15 h",
@@ -2749,7 +2749,7 @@
     "POLES_VICTORY": {
       "name": "Vitória Polonesa",
       "desc": "Vença uma partida jogando com os poloneses.",
-      "pct": 12.0,
+      "pct": 12.1,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Exige Dawn of the Dukes; também sai ao vencer a primeira missão de Jadwiga.",
       "difficulty": 1,
       "time": "~3 min",
@@ -2906,7 +2906,7 @@
     "ACHIEVEMENT_CONSTRUCTION_CANCELLATION": {
       "name": "Cancelamento da Construção",
       "desc": "Destrua a Maravilha Rashtrakuta antes que ela seja completada em",
-      "pct": 2.5,
+      "pct": 2.6,
       "tip": "Em <em>Libertação?</em>, destrua a Maravilha rashtrakuta antes de ficar pronta. Com os dois Trabucos iniciais e elefantes, derrube os três primeiros Castelos e vá na Maravilha. Destrava ao vencer.",
       "difficulty": 3,
       "time": "~1 h",
@@ -3053,7 +3053,7 @@
     "ACHIEVEMENT_NOT_JUST_A_MILITIA": {
       "name": "Mais do que uma milícia",
       "desc": "Atualize sua Milícia para Homens de Armas.",
-      "pct": 53.6,
+      "pct": 53.7,
       "tip": "Na partida de treino, avance para a Era Feudal, faça um Quartel e pesquise <em>Homem de Armas</em>. Você não precisa ter nenhuma Milícia viva.",
       "difficulty": 1,
       "time": "~5 min",
@@ -3161,7 +3161,7 @@
     "ACHIEVEMENT_BON_VOYAGE": {
       "name": "Bon Voyage",
       "desc": "Ative a Exploração Automática em qualquer Modo de Jogo.",
-      "pct": 32.2,
+      "pct": 32.3,
       "tip": "Selecione o Batedor, abra os comandos (atalho G) e clique no ícone de Exploração Automática. Não funciona se o mapa estiver todo revelado, então deixe <em>Revelar Mapa</em> em Normal.",
       "difficulty": 1,
       "time": "~1 min",
@@ -3901,7 +3901,7 @@
     "ACHIEVEMENT_DAIMYO_OF_THE_NINE_PROVINCES": {
       "name": "Daimyo das Nove Províncias",
       "desc": "Derrote o Xogum e conquistou as nove províncias em 1600 EC em ''Shimazu (1545)''",
-      "pct": 11.0,
+      "pct": 11.1,
       "tip": "Em <em>Shimazu (1545)</em>, destrua os 9 Castelos das províncias antes de 1600. Minere o ouro sem guarda perto do início, faça a missão do grande posto comercial (libera mosqueteiros), não pague o Xogum e avance com 40+ mosqueteiros e 6+ cercos.",
       "difficulty": 4,
       "time": "~1,5 h",
@@ -4205,7 +4205,7 @@
     "ACHIEVEMENT_ADMIRABLE_ADMIRAL": {
       "name": "Almirante Admirável",
       "desc": "Pesquisou todas as tecnologias navais em ''Levante as Velas''.",
-      "pct": 11.5,
+      "pct": 11.4,
       "tip": "Em <em>Levante as Velas</em>, pesquise todas as tecnologias navais: destrua os estaleiros inimigos perto das suas minas a nordeste e leste e treine navios dos dois lados.",
       "difficulty": 3,
       "time": "~1 h",
@@ -4413,7 +4413,7 @@
     "ACHIEVEMENT_BUT_ITS_PROVOCATIVE": {
       "name": "Mas é Provocativo",
       "desc": "Provocou Fu Jian antes que ele estivesse pronto em ''Xie An (383)''.",
-      "pct": 13.9,
+      "pct": 14.0,
       "tip": "Em <em>Xie An (383)</em>, provoque Fu Jian antes de ele estar pronto. Nenhum guia detalha o gatilho; ataque-o cedo. Aproveite para levar Carroças de Foguete para o Exibição de Fogos de Artifício.",
       "difficulty": 3,
       "time": "~1 h",
@@ -4442,7 +4442,7 @@
     "SHU_VICTORY": {
       "name": "Vitória de Shu",
       "desc": "Vença uma partida jogando com os Shu.",
-      "pct": 27.4,
+      "pct": 27.5,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Exige The Three Kingdoms.",
       "difficulty": 1,
       "time": "~3 min",
@@ -4457,7 +4457,7 @@
     "WU_VICTORY": {
       "name": "Vitória de Wu",
       "desc": "Vença uma partida jogando com os Wu.",
-      "pct": 23.5,
+      "pct": 23.6,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Exige The Three Kingdoms.",
       "difficulty": 1,
       "time": "~3 min",
@@ -4600,7 +4600,7 @@
     "ACHIEVEMENT_DRIVE_BY_BARRAGE": {
       "name": "Bombardeio de Passagem",
       "desc": "Construa 20 Carruagens de Guerra jogando com os Shu.",
-      "pct": 12.1,
+      "pct": 12.2,
       "tip": "Jogue de Shu e construa 20 Carruagens de Guerra. Escaramuça Imperial com 200 de população.",
       "difficulty": 1,
       "time": "~15 min",
@@ -4684,7 +4684,7 @@
     "JURCHENS_VICTORY": {
       "name": "Vitória de Jurchéns",
       "desc": "Vença uma partida jogando com os Jurchéns .",
-      "pct": 14.5,
+      "pct": 14.6,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Exige The Three Kingdoms. Um guia relata que o atalho de pontuação falhou para estas civilizações novas; se acontecer, vença um Regicídio com recursos altos e início Imperial.",
       "difficulty": 1,
       "time": "~3 min",
@@ -4712,7 +4712,7 @@
     "ACHIEVEMENT_FIREWORKS_SHOW": {
       "name": "Exibição de Fogos de Artifício",
       "desc": "Dispare 100 projéteis com Carroças de Foguete.",
-      "pct": 72.1,
+      "pct": 72.0,
       "tip": "Dispare 100 projéteis com Carroças de Foguete (chineses, jurchéns, quitais ou coreanos). Também sai na batalha <em>Xie An (383)</em> se você levar as carroças para a luta.",
       "difficulty": 1,
       "time": "~15 min",
@@ -4763,7 +4763,7 @@
     "ACHIEVEMENT_IRON_ARMY": {
       "name": "Exército de Ferro",
       "desc": "Bloqueie 100 ataques com Pagodes jogando com os jagudos.",
-      "pct": 8.9,
+      "pct": 9.0,
       "tip": "Jogue de jurchéns e bloqueie 100 ataques com Pagodes de Ferro (a cavalaria única). Deixe-os apanhar de arqueiros e infantaria da IA.",
       "difficulty": 2,
       "time": "~20 min",
@@ -4777,7 +4777,7 @@
     "ACHIEVEMENT_MEDIEVAL_SLASHER": {
       "name": "Retalhador Medieval",
       "desc": "Mate 50 unidades com Liao Daos jogando com os Khitans.",
-      "pct": 13.5,
+      "pct": 13.6,
       "tip": "Jogue de quitais e mate 50 unidades com Liao Daos.",
       "difficulty": 2,
       "time": "~20 min",
@@ -4966,7 +4966,7 @@
     "ACHIEVEMENT_OUR_LITTLE_PONIES": {
       "name": "Nossos Pequenos Pôneis",
       "desc": "Traga todos os 25 cavalos para o curral aliado em ''A Batalha de Tucapel''.",
-      "pct": 20.1,
+      "pct": 20.2,
       "tip": "Em <em>A Batalha de Tucapel</em>, limpe os inimigos nos 5 locais dos cavalos e conduza os 25 potros ao curral aliado.",
       "difficulty": 3,
       "time": "~1 h",
@@ -4989,7 +4989,7 @@
     "ACHIEVEMENT_TAKE_IRACA": {
       "name": "Não Se Pode Simplesmente Tomar Iraca",
       "desc": "Não permita que seu inimigo conquiste o estado de Iraca para o lado dele em ''Zipa e Zaque''.",
-      "pct": 14.4,
+      "pct": 14.5,
       "tip": "Em <em>Zipa e Zaque</em>, não deixe o inimigo conquistar Iraca: evite tomar o apoio de Iraca cedo; ou bloqueie o portão com um assentamento e capture Iraca depois do nono Castelo e antes do décimo.",
       "difficulty": 3,
       "time": "~1 h",
@@ -5036,7 +5036,7 @@
     "ACHIEVEMENT_TUPI_OR_NOT_TUPI": {
       "name": "Tupi ou não Tupi",
       "desc": "Vença a missão ''Êxodo'' sem perder mais de 3 carroças de refugiados.",
-      "pct": 30.1,
+      "pct": 30.2,
       "tip": "Em <em>Êxodo</em>, perca no máximo 3 das 20 carroças de refugiados: escolte-as e bloqueie os três pontos de desembarque, sobretudo os dois da esquerda.",
       "difficulty": 3,
       "time": "~45 min",
@@ -5063,7 +5063,7 @@
     "MUISCA_VICTORY": {
       "name": "Vitória Chibchas",
       "desc": "Vença uma partida jogando como os chibchas.",
-      "pct": 45.3,
+      "pct": 45.4,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Exige The Last Chieftains.",
       "difficulty": 1,
       "time": "~3 min",
@@ -5107,7 +5107,7 @@
     "ACHIEVEMENT_CAMPAIGN_HARALD1_COMPLETED": {
       "name": "A Jornada do Herói",
       "desc": "Conclua a Campanha O Príncipe Exilado.",
-      "pct": 33.3,
+      "pct": 33.4,
       "tip": "Vença a missão final da campanha de O Príncipe Exilado (Haroldo), em qualquer dificuldade. Jogue já fazendo as conquistas de missão desta campanha para não repetir fases. Pegue o baú lendário de cada missão para o Acumulardrada.",
       "difficulty": 2,
       "together": [
@@ -5121,7 +5121,7 @@
     "ACHIEVEMENT_THE_STUFF_OF_LEGEND": {
       "name": "A Essência das Lendas",
       "desc": "Conclua as missões secundárias referentes à derrota de uma cidade siciliana em ''Serva da Morte''.",
-      "pct": 19.3,
+      "pct": 19.4,
       "tip": "Em <em>Serva da Morte</em>, conclua as missões secundárias das cidades sicilianas: verde (destrua as 3 torres externas), amarelo (mate a escolta e escolha a rota sul), laranja (minere a pilha de pedra que abre o túnel). O vermelho solta uma Maravilha por volta dos 50 min.",
       "difficulty": 4,
       "time": "~1,5 h",
@@ -5133,7 +5133,7 @@
     "ACHIEVEMENT_GANG_BACK_TOGETHER": {
       "name": "Reunindo a Turma",
       "desc": "Encontre todos os soldados varangianos em Constantinopla em ''O Guerreiro que Alimentou os Lobos''.",
-      "pct": 29.8,
+      "pct": 29.9,
       "tip": "Em <em>O Guerreiro que Alimentou os Lobos</em>, encontre os soldados varangianos dos 12 quartéis verdes de Constantinopla. Use os 4 mosteiros como pontos de apoio; os dois últimos ficam perto das docas e as cercas só abrem avançando a missão principal.",
       "difficulty": 3,
       "time": "~1 h",
@@ -5145,7 +5145,7 @@
     "ACHIEVEMENT_CAMPAIGN_HARALD2_COMPLETED": {
       "name": "Tirano do Elmo com Chifres",
       "desc": "Conclua a Campanha O Governante Duro.",
-      "pct": 27.6,
+      "pct": 27.8,
       "tip": "Vença a missão final da campanha de O Governante Duro, em qualquer dificuldade. Jogue já fazendo as conquistas de missão desta campanha para não repetir fases.",
       "difficulty": 2,
       "together": [
@@ -5159,7 +5159,7 @@
     "ACHIEVEMENT_LEAVE_MAGNUS_ALONE": {
       "name": "Deixem Magno em Paz!!",
       "desc": "Não permita que o inimigo destrua uma única Doca aliada em ''Através dos Juncos da Matança''.",
-      "pct": 19.6,
+      "pct": 19.7,
       "tip": "Em <em>Através dos Juncos da Matança</em>, não deixe destruir nenhuma das 6 docas aliadas: minere pedra cedo, dois Castelos e torres a oeste, frota em rodízio (defesa + ataque). No Padrão, Navios de Fogo e Dracares bastam.",
       "difficulty": 4,
       "time": "~1 h",
@@ -5171,7 +5171,7 @@
     "ACHIEVEMENT_YOUR_GOD_NOW": {
       "name": "Sou Seu Deus Agora",
       "desc": "Pacifique ao menos 2 condados com uma Relíquia em seus Mosteiros em \"Homens Errantes da Noruega\".",
-      "pct": 26.6,
+      "pct": 26.7,
       "tip": "Em <em>Homens Errantes da Noruega</em>, pacifique 2 condados com relíquias nos Mosteiros deles. São 3 relíquias (abaixo da base laranja, acima da sua, à direita da roxa); ordem: amarelo, roxo, verde. O baú lendário fica ao sul da base azul.",
       "difficulty": 3,
       "time": "~1 h",
@@ -5183,7 +5183,7 @@
     "ACHIEVEMENT_CAMPAIGN_HARALD3_COMPLETED": {
       "name": "Sete Pés de Terra Inglesa",
       "desc": "Conclua a Campanha O Último Viking.",
-      "pct": 20.1,
+      "pct": 20.3,
       "tip": "Vença a missão final da campanha de O Último Viking, em qualquer dificuldade. Jogue já fazendo as conquistas de missão desta campanha para não repetir fases.",
       "difficulty": 2,
       "together": [
@@ -5197,7 +5197,7 @@
     "ACHIEVEMENT_GET_OUT_OF_MY_SWAMP": {
       "name": "Caia Fora do Meu Pântano!",
       "desc": "Não permita que o inimigo capture o Monumento em Riccall em ''Portão de Fulford''.",
-      "pct": 22.9,
+      "pct": 23.1,
       "tip": "Em <em>Portão de Fulford</em>, não deixe capturarem o Monumento de Riccall: bestas no entroncamento, Castelo no lado leste e torre contra o amarelo.",
       "difficulty": 3,
       "time": "~1 h",
@@ -5209,7 +5209,7 @@
     "ACHIEVEMENT_HOARDRADA": {
       "name": "Acumulardrada",
       "desc": "Vença \"A batalha de Stamford Bridge\" com todos os itens lendários coletados.",
-      "pct": 6.4,
+      "pct": 6.5,
       "tip": "Pegue o baú lendário de cada missão das três campanhas de Haroldo e vença <em>A Batalha de Stamford Bridge</em>. Siga a ordem das campanhas (Príncipe Exilado, Governante Duro, Último Viking); perder um baú pode travar a conquista. Veja onde fica cada baú antes de começar a missão; se faltar um, rejogue aquela missão antes de Stamford Bridge.",
       "difficulty": 5,
       "sources": [
@@ -5220,7 +5220,7 @@
     "SAXONS_VICTORY": {
       "name": "Vitória dos Saxões",
       "desc": "Vença uma partida jogando com os saxões.",
-      "pct": 43.4,
+      "pct": 43.6,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Exige The Viking Sagas.",
       "difficulty": 1,
       "time": "~3 min",
@@ -5235,7 +5235,7 @@
     "VARANGIANS_VICTORY": {
       "name": "Vitória dos Varangianos",
       "desc": "Vença uma partida jogando com os varangianos.",
-      "pct": 57.3,
+      "pct": 57.5,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Exige The Viking Sagas.",
       "difficulty": 1,
       "time": "~3 min",
@@ -5250,7 +5250,7 @@
     "DANES_VICTORY": {
       "name": "Vitória dos Dinamarqueses",
       "desc": "Vença uma partida jogando com os dinamarqueses.",
-      "pct": 51.7,
+      "pct": 51.9,
       "tip": "Atalho: escaramuça contra 1 IA no modo <em>Death Match</em>, vitória por <em>Pontuação</em> de 4.000 e início Pós-Imperial; a pontuação passa da meta em segundos. Também conta qualquer vitória normal (campanha, escaramuça ou online). Exige The Viking Sagas.",
       "difficulty": 1,
       "time": "~3 min",
@@ -5265,7 +5265,7 @@
     "ACHIEVEMENT_MURDER_FOR_HIRE": {
       "name": "Assassinato por Encomenda",
       "desc": "Acumule 10.000 de ouro usando Guardas Varegues.",
-      "pct": 34.8,
+      "pct": 35.0,
       "tip": "Jogue de varangianos e acumule 10.000 de ouro com Guardas Varegues (eles rendem ouro lutando). Faça muitos e ataque sem parar.",
       "difficulty": 2,
       "time": "~40 min",
